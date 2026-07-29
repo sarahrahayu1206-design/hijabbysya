@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Keranjang - Hijab by Sya</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            Hijab by Sya
+        </div>
+
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="produk.html">Produk</a>
+            <a href="tentang.html">Tentang Kami</a>
+            <a href="kontak.html">Kontak</a>
+            <a href="keranjang.html">🛒 Keranjang</a>
+        </div>
+    </nav>
+
+
+    <!-- KERANJANG -->
+    <section class="cart-section">
+
+        <div class="cart-header">
+            <p>KERANJANG BELANJA</p>
+            <h1>Keranjang Kamu</h1>
+        </div>
+
+        <div id="cart-list">
+            <!-- Produk keranjang akan muncul di sini -->
+        </div>
+
+        <div class="cart-total">
+            <h3>Total:</h3>
+            <h2 id="cart-total">Rp0</h2>
+
+            <button onclick="openCheckout()" class="checkout-btn">
+                Checkout
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

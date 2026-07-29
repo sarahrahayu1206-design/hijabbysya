@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout - Hijab by Sya</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            Hijab by Sya
+        </a>
+
+        <div class="nav-menu">
+
+            <a href="index.html">Home</a>
+
+            <a href="produk.html">Produk</a>
+
+            <a href="keranjang.html">🛒 Keranjang</a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="checkout-section">
+
+        <div class="checkout-header">
+
+            <p>HIJAB BY SYA</p>
+
+            <h1>Checkout</h1>
+
+        </div>
+
+
+        <div class="checkout-box">
+
+            <h2>Data Pemesan</h2>
+
+            <form id="checkout-form">
+
+                <label>
+                    Nama Lengkap
+                </label>
+
+                <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+
+
+                <label>
+                    Nomor WhatsApp
+                </label>
+
+                <input type="tel" id="whatsapp" placeholder="08xxxxxxxxxx" required>
+
+
+                <label>
+                    Alamat Lengkap
+                </label>
+
+                <textarea id="alamat" placeholder="Masukkan alamat lengkap" required></textarea>
+
+
+                <label>
+                    Metode Pembayaran
+                </label>
+
+                <select id="pembayaran" required>
+
+                    <option value="">
+                        Pilih pembayaran
+                    </option>
+
+                    <option value="Transfer Bank">
+                        Transfer Bank
+                    </option>
+
+                    <option value="COD">
+                        COD
+                    </option>
+
+                    <option value="E-Wallet">
+                        E-Wallet
+                    </option>
+
+                </select>
+
+
+                <div class="checkout-total">
+
+                    <span>Total Pembayaran</span>
+
+                    <strong id="checkout-total">
+                        Rp0
+                    </strong>
+
+                </div>
+
+
+                <button type="submit" class="checkout-submit">
+                    Buat Pesanan
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

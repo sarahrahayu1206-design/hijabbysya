@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Produk - Hijab by Sya</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="img/logo.jpeg" alt="Hijab by Sya">
+        </a>
+
+        <div class="nav-menu">
+
+            <a href="index.html">Home</a>
+
+            <a href="produk.html" class="active">
+                Produk
+            </a>
+
+            <a href="tentang.html">
+                Tentang Kami
+            </a>
+
+            <a href="kontak.html">
+                Kontak
+            </a>
+
+            <a href="keranjang.html" class="cart">
+                🛒
+                <span id="cart-count">0</span>
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= HEADER PRODUK ================= -->
+
+    <section class="product-header">
+
+        <p>KOLEKSI HIJAB KAMI</p>
+
+        <h1>Semua Produk</h1>
+
+        <span>
+            Temukan hijab favoritmu untuk melengkapi gaya sehari-hari.
+        </span>
+
+    </section>
+
+
+    <!-- ================= DAFTAR PRODUK ================= -->
+
+    <section class="all-products">
+
+        <!-- PRODUK 1 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img src="img/produk1.jpeg" alt="Hijab Viscose">
+
+                <span class="badge">
+                    Best Seller
+                </span>
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="category">
+                    Hijab
+                </p>
+
+                <h3>
+                    Hijab Viscose
+                </h3>
+
+                <p class="description">
+                    Hijab viscose yang lembut, nyaman dan cocok
+                    digunakan untuk aktivitas sehari-hari.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        Rp35.000
+                    </strong>
+
+                    <button onclick="addToCart(1)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUK 2 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img src="img/produk2.jpeg" alt="Hijab Segitiga Instan Rayon">
+
+                <span class="badge">
+                    Favorit
+                </span>
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="category">
+                    Hijab
+                </p>
+
+                <h3>
+                    Hijab Segitiga Instan Rayon
+                </h3>
+
+                <p class="description">
+                    Hijab praktis berbahan rayon yang nyaman
+                    dan mudah digunakan.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        Rp40.000
+                    </strong>
+
+                    <button onclick="addToCart(2)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUK 3 -->
+
+        <div class="product-card">
+
+            <div class="product-image">
+
+                <img src="img/produk3.jpeg" alt="Hijab Segitiga Ceruty Baby Doll">
+
+                <span class="badge">
+                    Premium
+                </span>
+
+            </div>
+
+            <div class="product-info">
+
+                <p class="category">
+                    Hijab
+                </p>
+
+                <h3>
+                    Hijab Segitiga Ceruty Baby Doll
+                </h3>
+
+                <p class="description">
+                    Bahan ceruty baby doll yang ringan dan
+                    memberikan tampilan anggun.
+                </p>
+
+                <div class="product-bottom">
+
+                    <strong>
+                        Rp45.000
+                    </strong>
+
+                    <button onclick="addToCart(3)">
+                        + Keranjang
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>Hijab by Sya</h2>
+
+        <p>
+            Hijab nyaman untuk gaya terbaikmu.
+        </p>
+
+        <div class="footer-line"></div>
+
+        <p class="copyright">
+            © 2026 Hijab by Sya. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
